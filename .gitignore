@@ -1,0 +1,9 @@
+.build
+.cache
+.pycache
+dist
+.DS_Store
+.swiftpm
+generated_apps/*
+!generated_apps/.gitkeep
+backend/.venv
